@@ -1,0 +1,20 @@
+{
+  "name": "streaming_form_data",
+  "package": "streaming-form-data",
+  "version": "1.0.0",
+  "title": "مكتبة streaming_form_data — مكتبة streaming_form_data للغة APL للغة APL",
+  "description": "مكتبة streaming_form_data للغة APL. كلمات عربية للغة APL تلف حزمة streaming_form_data.",
+  "entry": "streaming_form_data_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "streaming-form-data"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "streaming_form_data"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-streaming_form_data"
+}
